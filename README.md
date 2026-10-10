@@ -12,6 +12,8 @@
 
 ![Cursor](https://img.shields.io/badge/Cursor-IDE-brightgreen?style=flat-square) ![Language](https://img.shields.io/badge/Language-简体中文-red?style=flat-square) ![VS Code Compat](https://img.shields.io/badge/VS%20Code%20Compat-100%25-blue?style=flat-square) ![Entries](https://img.shields.io/badge/翻译条目-1982%2B-gold?style=flat-square)
 
+**简体中文** · [English](README.en.md)
+
 </div>
 
 ---
