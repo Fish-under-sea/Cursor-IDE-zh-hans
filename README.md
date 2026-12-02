@@ -1,20 +1,23 @@
-> **⏸️ 暂停维护** · 最近提交：2026-04-14（约 5 个月前）
->
-> 汉化词条依赖上游 Microsoft vscode-loc 词库；等上游词条更新后同步跟进。
-
 <div align="center">
 
-# 🔥 Cursor IDE 简体中文语言包 🔥
+<img src="languagepack.png" alt="Cursor IDE 简体中文语言包" width="96">
 
-**汉化全适配 —— 强迫症福音**
-
-基于 Microsoft [`vscode-loc`](https://github.com/microsoft/vscode-loc) 社区语言包开发 · 适配 Cursor 独家功能
-
-![Cursor](https://img.shields.io/badge/Cursor-IDE-brightgreen?style=flat-square) ![Language](https://img.shields.io/badge/Language-简体中文-red?style=flat-square) ![VS Code Compat](https://img.shields.io/badge/VS%20Code%20Compat-100%25-blue?style=flat-square) ![Entries](https://img.shields.io/badge/翻译条目-1982%2B-gold?style=flat-square)
+# Cursor IDE 简体中文语言包
 
 **简体中文** · [English](README.en.md)
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-IDE-brightgreen?style=flat-square)
+![Language](https://img.shields.io/badge/Language-zh--hans-red?style=flat-square)
+![Entries](https://img.shields.io/badge/Entries-1982%2B-gold?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+
+**Cursor IDE 简体中文语言包：基于 Microsoft vscode-loc 社区项目，适配 Agent / Composer / Glass UI**
+
 </div>
+
+> [!WARNING]
+> **维护状态：已归档（Archived）** — 本项目已停止维护并设为只读归档，代码与文档仅作历史参考。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 ---
 

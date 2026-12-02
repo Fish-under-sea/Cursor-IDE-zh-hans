@@ -1,20 +1,23 @@
-> **⏸️ Paused** · Last commit: 2026-04-14 (about 5 months ago)
->
-> The localized strings depend on Microsoft's upstream `vscode-loc` glossary; updates will follow once upstream entries change.
-
 <div align="center">
 
-# 🔥 Cursor IDE Simplified Chinese Language Pack 🔥
+<img src="languagepack.png" alt="Cursor IDE Simplified Chinese Language Pack" width="96">
 
-**Full localization coverage — a treat for the detail-obsessed**
-
-Built on Microsoft's [`vscode-loc`](https://github.com/microsoft/vscode-loc) community language pack · adapted for Cursor's exclusive features
-
-![Cursor](https://img.shields.io/badge/Cursor-IDE-brightgreen?style=flat-square) ![Language](https://img.shields.io/badge/Language-简体中文-red?style=flat-square) ![VS Code Compat](https://img.shields.io/badge/VS%20Code%20Compat-100%25-blue?style=flat-square) ![Entries](https://img.shields.io/badge/翻译条目-1982%2B-gold?style=flat-square)
+# Cursor IDE Simplified Chinese Language Pack
 
 [简体中文](README.md) · **English**
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3-6e7681?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-IDE-brightgreen?style=flat-square)
+![Language](https://img.shields.io/badge/Language-zh--hans-red?style=flat-square)
+![Entries](https://img.shields.io/badge/Entries-1982%2B-gold?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+
+**Simplified Chinese language pack for Cursor IDE: built on Microsoft vscode-loc, adapted for Agent, Composer, and Glass UI**
+
 </div>
+
+> [!WARNING]
+> **Maintenance Status: Archived** — This repository is archived and read-only for historical reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 ---
 
